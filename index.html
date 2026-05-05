@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RZONE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      :root {
+        --purple: #9b5de5;
+        --purple-dark: #6a2fbf;
+        --purple-glow: rgba(155,93,229,0.35);
+        --accent: #f15bb5;
+        --accent2: #00bbf9;
+        --bg: #07000f;
+        --bg2: #0f0020;
+        --card-bg: rgba(255,255,255,0.04);
+        --border: rgba(155,93,229,0.2);
+        --text: #e8deff;
+        --muted: #7a6e99;
+      }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'Poppins', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,h2,h3,h4,h5,h6 { font-family: 'Poppins', sans-serif; }
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: var(--bg); }
+      ::-webkit-scrollbar-thumb { background: var(--purple-dark); border-radius: 3px; }
+      .placeholder\:text-white::placeholder { color: rgba(255,255,255,0.4); }
+
+      /* Global animation keyframes */
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(24px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulse-glow {
+        0%,100% { box-shadow: 0 0 20px var(--purple-glow); }
+        50%      { box-shadow: 0 0 45px var(--purple-glow), 0 0 80px rgba(155,93,229,0.15); }
+      }
+      @keyframes float {
+        0%,100% { transform: translateY(0); }
+        50%      { transform: translateY(-10px); }
+      }
+      @keyframes shimmer {
+        0%   { background-position: -200% center; }
+        100% { background-position: 200% center; }
+      }
+      @keyframes scan {
+        0%   { transform: translateY(-100%); }
+        100% { transform: translateY(400%); }
+      }
+      @keyframes noise {
+        0%,100% { background-position: 0 0; }
+        50%      { background-position: 100% 100%; }
+      }
+
+      .fade-up { animation: fadeUp 0.5s ease both; }
+      .float   { animation: float 4s ease-in-out infinite; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

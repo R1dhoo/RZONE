@@ -1,0 +1,82 @@
+{
+  "3498": {
+    "rating": 5,
+    "verdict": "Masterpiece",
+    "verdictColor": "#f59e0b",
+    "summary": "GTA V sampai sekarang masih jadi benchmark open world terbaik. Dunia Los Santos terasa hidup banget, karakter utamanya memorable, dan mode online-nya masih aktif sampai sekarang. Wajib main kalau belum.",
+    "pros": ["Open world terluas dan terdetail", "Tiga karakter utama yang unik", "Misi story mode seru & variatif"],
+    "cons": ["Online butuh server stabil", "Loading awal cukup lama"],
+    "playtime": "60–100+ jam",
+    "recommended": true
+  },
+  "3328": {
+    "rating": 5,
+    "verdict": "Capolavoro",
+    "verdictColor": "#a855f7",
+    "summary": "The Witcher 3 adalah RPG terbaik yang pernah ada menurut saya. Ceritanya dalam, pilihan dialog punya konsekuensi nyata, dan dunianya indah banget. DLC Blood & Wine bahkan lebih bagus dari banyak game full price.",
+    "pros": ["Cerita & karakter terdalam", "Open world yang artistik", "DLC berkualitas tinggi"],
+    "cons": ["Butuh PC/konsol yang cukup kuat", "Awal agak lambat pacenya"],
+    "playtime": "80–150 jam",
+    "recommended": true
+  },
+  "22509": {
+    "rating": 5,
+    "verdict": "Tanpa Batas",
+    "verdictColor": "#22c55e",
+    "summary": "Minecraft bukan sekadar game, ini kanvas kreativitas tanpa batas. Dari survival mode yang menegangkan sampai redstone yang bikin otak muter, tidak ada game lain yang bisa memberi pengalaman sebebas ini.",
+    "pros": ["Kreativitas tanpa batas", "Update rutin & komunitas besar", "Bisa offline"],
+    "cons": ["Grafis sederhana (tapi justru iconic)", "Bisa bikin lupa waktu"],
+    "playtime": "∞ jam",
+    "recommended": true
+  },
+  "28": {
+    "rating": 5,
+    "verdict": "Sinema Interaktif",
+    "verdictColor": "#ef4444",
+    "summary": "RDR2 adalah game dengan atmosfer paling imersif yang pernah saya mainkan. Detail dunianya gila-gilaan, cerita Arthur Morgan bikin emosi, dan setiap sudut peta ada sesuatu untuk ditemukan.",
+    "pros": ["Atmosfer & detail dunia luar biasa", "Cerita emosional & dalam", "Grafis terbaik di kelasnya"],
+    "cons": ["Pace lambat di awal", "Kontrol agak kaku"],
+    "playtime": "60–80 jam",
+    "recommended": true
+  },
+  "4200": {
+    "rating": 5,
+    "verdict": "Puzzle Sempurna",
+    "verdictColor": "#06b6d4",
+    "summary": "Portal 2 adalah game puzzle terbaik sepanjang masa. Mekanisme portal-nya genius, humornya cerdas, dan mode co-op-nya bikin seru main bareng teman. Salah satu game yang wajib dimainkan semua orang.",
+    "pros": ["Puzzle design genius", "Humor & narasi yang cerdas", "Co-op seru banget"],
+    "cons": ["Relatif singkat untuk game single player", "Tidak ada replayability tinggi"],
+    "playtime": "10–15 jam",
+    "recommended": true
+  },
+  "41494": {
+    "rating": 4,
+    "verdict": "Ambisi Tinggi",
+    "verdictColor": "#f59e0b",
+    "summary": "Setelah patch besar, Cyberpunk 2077 akhirnya jadi game yang dijanjikan. Night City adalah kota paling indah dalam sejarah gaming, dan cerita V + Johnny Silverhand sangat berkesan. Worth it sekarang.",
+    "pros": ["Night City yang memukau", "Cerita & karakter kuat", "Build variety yang dalam"],
+    "cons": ["Masih ada bug kecil di sana-sini", "AI musuh kurang pintar"],
+    "playtime": "50–80 jam",
+    "recommended": true
+  },
+  "58175": {
+    "rating": 4,
+    "verdict": "Adrenalin Non-Stop",
+    "verdictColor": "#ef4444",
+    "summary": "DOOM Eternal adalah FPS paling intens yang pernah ada. Setiap pertarungan terasa seperti teka-teki yang harus dipecahkan dengan cepat dan brutal. Musik Mick Gordon-nya epic banget.",
+    "pros": ["Combat paling satisfying di genre FPS", "Soundtrack metal yang hype", "Level design menantang"],
+    "cons": ["Kurva kesulitan tajam", "Story tipis"],
+    "playtime": "20–30 jam",
+    "recommended": true
+  },
+  "27789": {
+    "rating": 5,
+    "verdict": "Indie Terbaik",
+    "verdictColor": "#8b5cf6",
+    "summary": "Hollow Knight membuktikan bahwa game indie bisa mengalahkan game AAA. Dunia Hallownest terasa misterius dan luas, combat-nya memuaskan, dan lore-nya dalam banget kalau mau digali.",
+    "pros": ["Atmosfer & art style unik", "Combat yang menantang & rewarding", "Harga sangat terjangkau"],
+    "cons": ["Bisa bikin frustasi di boss tertentu", "Navigasi kadang membingungkan"],
+    "playtime": "40–60 jam",
+    "recommended": true
+  }
+}
